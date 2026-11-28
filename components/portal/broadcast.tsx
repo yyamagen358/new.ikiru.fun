@@ -294,6 +294,40 @@ export function Broadcast() {
               </span>
             </a>
           ))}
+
+          {/*
+            げんさんと3体のAIの対話シリーズ。content.ikiru.fun ではなく
+            このホスト自身の /dialogue へ飛ぶので CONTENT_ORIGIN を付けない。
+            他の入口と同じ帯の形で、絵文字の代わりに締め画像を置く。
+          */}
+          <a
+            href="/dialogue"
+            className="group flex items-center gap-4 rounded-2xl bg-portal-cream/60 border border-portal-amber/25 px-3 py-3 [@media(min-width:700px)]:px-4 transition-colors duration-200 hover:bg-portal-cream-deep/70 hover:border-portal-amber/50"
+          >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/dialogue/honban1-closing.jpg"
+              alt=""
+              width={1920}
+              height={1280}
+              loading="lazy"
+              className="block w-[96px] [@media(min-width:700px)]:w-[132px] aspect-[3/2] object-cover rounded-xl shrink-0"
+            />
+            <span className="min-w-0 flex-1">
+              <span className="block font-serif text-[1.05rem] font-bold text-portal-text-dark leading-snug">
+                げんさんと３者対話
+              </span>
+              <span className="block font-round text-[0.85rem] text-portal-text-soft mt-[3px]">
+                3体のAIとげんさんで、ASIとスピリチュアルを語り合う
+              </span>
+            </span>
+            <span
+              className="font-round text-[0.85rem] font-bold text-portal-amber-deep shrink-0 pr-2 transition-transform duration-200 group-hover:translate-x-[3px]"
+              aria-hidden="true"
+            >
+              →
+            </span>
+          </a>
         </div>
       </div>
     </section>

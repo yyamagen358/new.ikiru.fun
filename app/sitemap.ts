@@ -25,6 +25,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly" as const,
       priority: 0.8,
     })),
+    {
+      url: `${baseUrl}/dialogue`,
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
     ...["heal", "knowledge", "connect"].map((p) => ({
       url: `${baseUrl}/portal/${p}`,
       lastModified: now,
