@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { PortalNav } from "@/components/portal/portal-nav";
 import { PortalFooter } from "@/components/portal/portal-footer";
 import { PortalScrollWrapper } from "@/components/portal/portal-scroll-wrapper";
-import { YoutubeThumb } from "@/components/dialogue/youtube-thumb";
+import { YoutubePlayer } from "@/components/dialogue/youtube-player";
 import { episodes, youtubeUrl } from "@/components/dialogue/dialogue-data";
 
 export const metadata: Metadata = {
@@ -56,30 +56,20 @@ export default function DialoguePage() {
                     <p className="font-round text-[0.95rem] text-portal-text-soft mb-4">
                       {v.description}
                     </p>
-                    <a
-                      href={youtubeUrl(v.youtubeId)}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="group block rounded-2xl overflow-hidden border border-portal-amber/25 bg-white shadow-sm transition-shadow duration-200 hover:shadow-md"
-                    >
-                      <div className="relative">
-                        <YoutubeThumb id={v.youtubeId} alt={v.title} />
-                        <span
-                          className="absolute inset-0 flex items-center justify-center"
-                          aria-hidden="true"
-                        >
-                          <span className="flex items-center justify-center w-16 h-16 rounded-full bg-black/55 text-white text-2xl pl-1 transition-transform duration-200 group-hover:scale-110">
-                            ▶
-                          </span>
-                        </span>
-                      </div>
+                    <div className="rounded-2xl overflow-hidden border border-portal-amber/25 bg-white shadow-sm">
+                      <YoutubePlayer id={v.youtubeId} title={v.title} />
                       <p className="px-5 py-4 font-serif text-[1.02rem] font-bold text-portal-text-dark leading-snug">
                         {v.title}
-                        <span className="ml-2 font-round text-[0.78rem] font-normal text-portal-text-soft">
+                        <a
+                          href={youtubeUrl(v.youtubeId)}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="ml-2 font-round text-[0.78rem] font-normal text-portal-text-soft underline decoration-portal-amber/40 underline-offset-4 transition-colors hover:text-portal-amber-deep"
+                        >
                           YouTube で開く ↗
-                        </span>
+                        </a>
                       </p>
-                    </a>
+                    </div>
                   </article>
                 ))}
               </div>
