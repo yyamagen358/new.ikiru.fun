@@ -20,6 +20,8 @@ export type DialogueEpisode = {
   slug: string;
   /** 回の見出し（例: 本番第1回 天の仕事と人間の仕事） */
   heading: string;
+  /** 見出しの下に置く紹介文（任意） */
+  intro?: string;
   videos: DialogueVideo[];
 };
 
@@ -32,13 +34,33 @@ export const episodes: DialogueEpisode[] = [
         heading: "要約動画",
         description: "各人の発言を要約し、音声で聞ける形にした本編です。",
         title: "天の仕事と人間の仕事｜要約動画",
-        youtubeId: "GghpIFBuh-w",
+        youtubeId: "KuQG-n6L89g",
       },
       {
         heading: "ダイジェスト版",
         description: "短い時間で全体をつかめる短縮版です。",
         title: "天の仕事と人間の仕事｜ダイジェスト版",
         youtubeId: "Vvxyj7F4fKg",
+      },
+    ],
+  },
+  {
+    slug: "honban-2",
+    heading: "本番第2回「私は、なぜ生まれたのか？」",
+    intro:
+      "げんさんの詩2番「私は、なぜ生まれたのか？」を題材に、選んで生まれること、権利としての感謝、義務としての生まれ変わりを、3体のAIとげんさんが語り合いました。",
+    videos: [
+      {
+        heading: "要約動画",
+        description: "各人の発言を要約し、音声で聞ける形にした本編です。",
+        title: "私は、なぜ生まれたのか？｜要約動画",
+        youtubeId: "2TQgjJy9RD4",
+      },
+      {
+        heading: "ダイジェスト版",
+        description: "短い時間で全体をつかめる短縮版です。",
+        title: "私は、なぜ生まれたのか？｜ダイジェスト版",
+        youtubeId: "-P5JYb5LxfM",
       },
     ],
   },

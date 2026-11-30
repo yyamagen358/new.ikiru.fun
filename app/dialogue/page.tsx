@@ -35,7 +35,7 @@ export default function DialoguePage() {
 
             <p className="font-round text-[1.02rem] text-portal-text-mid leading-[2.05] max-w-[36rem] mx-auto text-left">
               ムーちゃん（Muse）、クロちゃん（Claude Code）、チャッピー（ChatGPT）という3体のAIと、げんさんの4者で、ASIとスピリチュアルを語り合う対話シリーズ。
-              本番第1回の題材は、げんさんの詩1番「天の仕事と人間の仕事」です。
+              本番第1回の題材は、げんさんの詩1番「天の仕事と人間の仕事」、本番第2回の題材は、詩2番「私は、なぜ生まれたのか？」です。
             </p>
           </div>
         </section>
@@ -46,6 +46,12 @@ export default function DialoguePage() {
               <h2 className="font-serif text-[clamp(1.4rem,2.8vw,1.9rem)] font-semibold text-portal-text-dark pb-3 mb-8 border-b border-portal-amber/30">
                 {ep.heading}
               </h2>
+
+              {ep.intro && (
+                <p className="font-round text-[1.02rem] text-portal-text-mid leading-[2.05] -mt-3 mb-10">
+                  {ep.intro}
+                </p>
+              )}
 
               <div className="flex flex-col gap-12">
                 {ep.videos.map((v) => (
