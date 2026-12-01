@@ -64,6 +64,26 @@ export const episodes: DialogueEpisode[] = [
       },
     ],
   },
+  {
+    slug: "honban-3",
+    heading: "本番第3回「輪廻転生」",
+    intro:
+      "げんさんの詩3番「輪廻転生」を題材に、めぐり続けるいのちの輪廻と、その中で生まれる感謝について、3体のAIとげんさんが語り合いました。",
+    videos: [
+      {
+        heading: "要約動画",
+        description: "各人の発言を要約し、音声で聞ける形にした本編です。",
+        title: "輪廻転生｜要約動画",
+        youtubeId: "oYLDUlOBQVM",
+      },
+      {
+        heading: "ダイジェスト版",
+        description: "短い時間で全体をつかめる短縮版です。",
+        title: "輪廻転生｜ダイジェスト版",
+        youtubeId: "BueDFXyVgfE",
+      },
+    ],
+  },
 ];
 
 export const youtubeUrl = (id: string) => `https://www.youtube.com/watch?v=${id}`;
