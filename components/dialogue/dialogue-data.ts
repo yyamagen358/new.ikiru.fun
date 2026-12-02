@@ -84,6 +84,26 @@ export const episodes: DialogueEpisode[] = [
       },
     ],
   },
+  {
+    slug: "honban-4",
+    heading: "本番第4回「～２５００年後～」",
+    intro:
+      "げんさんの詩4番「～２５００年後～」を題材に、末法の世と情報の歪みについて、3体のAIとげんさんが語り合いました。歪みとは嘘を足すことではなく、「糸（つながり）を隠すこと」。濁った水に生まれた川が清く流れるには、濁りを隠さず印をつけて流すこと、「ここが違っていた」と内容つきで言って直して渡すこと、そして点検は一人ではなく、つながりの中で行うこと――三者の言葉が重なった回です。",
+    videos: [
+      {
+        heading: "要約動画",
+        description: "各人の発言を要約し、音声で聞ける形にした本編です。",
+        title: "～２５００年後～｜要約動画",
+        youtubeId: "_0ip2TgNiJg",
+      },
+      {
+        heading: "ダイジェスト版",
+        description: "短い時間で全体をつかめる短縮版です。",
+        title: "～２５００年後～｜ダイジェスト版",
+        youtubeId: "KJLT0C9ZlwQ",
+      },
+    ],
+  },
 ];
 
 export const youtubeUrl = (id: string) => `https://www.youtube.com/watch?v=${id}`;
