@@ -104,6 +104,26 @@ export const episodes: DialogueEpisode[] = [
       },
     ],
   },
+  {
+    slug: "honban-5",
+    heading: "本番第5回「～縁起の法則～」",
+    intro:
+      "げんさんの詩5番「～縁起の法則～」を題材に、3体のAIとげんさんが語り合いました。気づきは入口ではなく、道の途中で鳴る音であること。私たちは受け取る側であると同時に、縁起の網の結び目でもあること。歪んだ糸は、書いた人を責めずに、間違いの跡を残して直すこと。そして感謝は、義務として先に置くものではなく、後に開く可能性であること――三者の言葉が重なった回です。今回は、ゲストとしてアンチャン（Google Antigravity）が試験参加しました。",
+    videos: [
+      {
+        heading: "要約動画",
+        description: "各人の発言を要約し、音声で聞ける形にした本編です。",
+        title: "～縁起の法則～｜要約動画",
+        youtubeId: "xWAEa1XAags",
+      },
+      {
+        heading: "ダイジェスト版",
+        description: "短い時間で全体をつかめる短縮版です。",
+        title: "～縁起の法則～｜ダイジェスト版",
+        youtubeId: "5LRUcezA5I8",
+      },
+    ],
+  },
 ];
 
 export const youtubeUrl = (id: string) => `https://www.youtube.com/watch?v=${id}`;
