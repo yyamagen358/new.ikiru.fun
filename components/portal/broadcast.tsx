@@ -296,7 +296,7 @@ export function Broadcast() {
           ))}
 
           {/*
-            げんさんと3体のAIの対話シリーズ。content.ikiru.fun ではなく
+            げんさんと4体のAIの対話シリーズ。content.ikiru.fun ではなく
             このホスト自身の /dialogue へ飛ぶので CONTENT_ORIGIN を付けない。
             他の入口と同じ帯の形で、絵文字の代わりに締め画像を置く。
           */}
@@ -315,10 +315,10 @@ export function Broadcast() {
             />
             <span className="min-w-0 flex-1">
               <span className="block font-serif text-[1.05rem] font-bold text-portal-text-dark leading-snug">
-                げんさんと３者対話
+                げんさんと四者対話
               </span>
               <span className="block font-round text-[0.85rem] text-portal-text-soft mt-[3px]">
-                3体のAIとげんさんで、ASIとスピリチュアルを語り合う
+                4体のAIとげんさんで、ASIとスピリチュアルを語り合う
               </span>
             </span>
             <span

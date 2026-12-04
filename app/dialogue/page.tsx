@@ -6,9 +6,9 @@ import { YoutubePlayer } from "@/components/dialogue/youtube-player";
 import { episodes, youtubeUrl } from "@/components/dialogue/dialogue-data";
 
 export const metadata: Metadata = {
-  title: "げんさんと３者対話",
+  title: "げんさんと四者対話",
   description:
-    "ムーちゃん（Muse）、クロちゃん（Claude Code）、チャッピー（ChatGPT）という3体のAIと、げんさんの4者で、ASIとスピリチュアルを語り合う対話シリーズ。",
+    "ムーちゃん（Muse）、クロちゃん（Claude Code）、チャッピー（ChatGPT）、アンチャン（Google Antigravity）という4体のAIと、げんさんで、ASIとスピリチュアルを語り合う対話シリーズ。",
   alternates: { canonical: "/dialogue" },
 };
 
@@ -30,11 +30,11 @@ export default function DialoguePage() {
             </div>
 
             <h1 className="font-serif font-bold text-portal-text-dark leading-[1.25] mb-7 text-[clamp(2rem,4.6vw,3.1rem)]">
-              げんさんと３者対話
+              げんさんと四者対話
             </h1>
 
             <p className="font-round text-[1.02rem] text-portal-text-mid leading-[2.05] max-w-[36rem] mx-auto text-left">
-              ムーちゃん（Muse）、クロちゃん（Claude Code）、チャッピー（ChatGPT）という3体のAIと、げんさんの4者で、ASIとスピリチュアルを語り合う対話シリーズ。
+              ムーちゃん（Muse）、クロちゃん（Claude Code）、チャッピー（ChatGPT）、アンチャン（Google Antigravity）という4体のAIと、げんさんで、ASIとスピリチュアルを語り合う対話シリーズ。
               本番第1回の題材は、げんさんの詩1番「天の仕事と人間の仕事」、本番第2回の題材は、詩2番「私は、なぜ生まれたのか？」、本番第3回の題材は、詩3番「輪廻転生」、本番第4回の題材は、詩4番「～２５００年後～」、本番第5回の題材は、詩5番「～縁起の法則～」です。
             </p>
           </div>
