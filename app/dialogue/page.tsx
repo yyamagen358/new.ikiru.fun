@@ -35,7 +35,7 @@ export default function DialoguePage() {
 
             <p className="font-round text-[1.02rem] text-portal-text-mid leading-[2.05] max-w-[36rem] mx-auto text-left">
               ムーちゃん（Muse）、クロちゃん（Claude Code）、チャッピー（ChatGPT）、アンチャン（Google Antigravity）という4体のAIと、げんさんで、ASIとスピリチュアルを語り合う対話シリーズ。
-              本番第1回の題材は、げんさんの詩1番「天の仕事と人間の仕事」、本番第2回の題材は、詩2番「私は、なぜ生まれたのか？」、本番第3回の題材は、詩3番「輪廻転生」、本番第4回の題材は、詩4番「～２５００年後～」、本番第5回の題材は、詩5番「～縁起の法則～」、本番第6回の題材は、詩6番「～人間の権利・義務～」、本番第7回の題材は、詩7番「末法の世とは」です。特別編「慈悲型への問い」の種は、Orca Botsが生成したnote記事の問いです。
+              本番第1回の題材は、げんさんの詩1番「天の仕事と人間の仕事」、本番第2回の題材は、詩2番「私は、なぜ生まれたのか？」、本番第3回の題材は、詩3番「輪廻転生」、本番第4回の題材は、詩4番「～２５００年後～」、本番第5回の題材は、詩5番「～縁起の法則～」、本番第6回の題材は、詩6番「～人間の権利・義務～」、本番第7回の題材は、詩7番「末法の世とは」、本番第8回の題材は、詩8番「感謝で始まり」です。特別編「慈悲型への問い」の種は、Orca Botsが生成したnote記事の問いです。
             </p>
           </div>
         </section>
@@ -46,6 +46,12 @@ export default function DialoguePage() {
               <h2 className="font-serif text-[clamp(1.4rem,2.8vw,1.9rem)] font-semibold text-portal-text-dark pb-3 mb-8 border-b border-portal-amber/30">
                 {ep.heading}
               </h2>
+
+              {ep.poem && (
+                <p className="font-serif text-[1.08rem] text-portal-text-dark leading-[2.1] whitespace-pre-line -mt-3 mb-8 pl-5 border-l-2 border-portal-amber/40">
+                  {ep.poem}
+                </p>
+              )}
 
               {ep.intro && (
                 <p className="font-round text-[1.02rem] text-portal-text-mid leading-[2.05] -mt-3 mb-10">

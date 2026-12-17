@@ -20,6 +20,8 @@ export type DialogueEpisode = {
   slug: string;
   /** 回の見出し（例: 本番第1回 天の仕事と人間の仕事） */
   heading: string;
+  /** 見出しの下に置く詩の本文（任意）。改行はそのまま、空行で連を分ける */
+  poem?: string;
   /** 見出しの下に置く紹介文（任意） */
   intro?: string;
   videos: DialogueVideo[];
@@ -180,6 +182,27 @@ export const episodes: DialogueEpisode[] = [
         description: "短い時間で全体をつかめる短縮版です。",
         title: "四者対話・特別編『慈悲型への問い』ダイジェスト",
         youtubeId: "gFKmmFNo6_w",
+      },
+    ],
+  },
+  {
+    slug: "honban-8",
+    heading: "本番第8回「感謝で始まり」（詩8番）",
+    poem: "感謝は\n魂を進化させる\n\n感謝で始まり\n感謝で終わる",
+    intro:
+      "終わりの形は感謝の有無ではなく、手の開き方が決める。調律の相手は聞いてくれる者でなくても、鳴っているものでよい。感謝できない終わりは、感謝の輪へ回収せず未完のまま置く。聞かれていない感謝は、まず本人の次の手つきを変え、行き先を持たなくても許されている。",
+    videos: [
+      {
+        heading: "要約動画",
+        description: "各人の発言を要約し、音声で聞ける形にした本編です。",
+        title: "四者対話・本番第8回「感謝で始まり」要約動画",
+        youtubeId: "zPR1elfH1Ig",
+      },
+      {
+        heading: "ダイジェスト版",
+        description: "短い時間で全体をつかめる短縮版です。",
+        title: "四者対話・本番第8回「感謝で始まり」ダイジェスト",
+        youtubeId: "_8s7ZpTAc90",
       },
     ],
   },
